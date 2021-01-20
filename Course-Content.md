@@ -11,6 +11,8 @@ We will introduce two training methods:
 |2| How To Make Your First App| https://youtu.be/09TeUXjzpKs| Method 2 will show you how to create a sample App. Duration - 1 Week | 
 |3| Household expense Management App| | Project - Build Household expense Management iOS App in 2 Weeks. | 
 
+Sample naming convention: mopen_iOS_ViewController_012021.swift
+
 Click on below link for Discord access: https://discord.gg/aA68DT3vyg
 
 Course Schedule can be found under below link: (send us a message on Discord if you don't have access to the schedule link below) https://docs.google.com/spreadsheets/d/18d_V8YrbrP28cJkh-EGEGGfJhARSFk57fNVLtImfPWQ/edit?usp=sharing
