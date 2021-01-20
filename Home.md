@@ -4,14 +4,13 @@ We are going to form code buddies out of interested coders and make Learning Swi
 
 Meetup page link: https://www.meetup.com/Open-Source-Programming-Meetup-Group
 
-The Training will be a 4 week program including a sample project to test your learning.
+The Training will be a **4 week program** including a sample project to test your learning.
 
-Coders will interacting with each other via Video conferencing hence sharing Video Conferencing Etiquette:
-
-Mute yourself when not speaking.
-Be on time.
-Ensure your technology (camera, mic etc...) works correctly.
-Use technology to fully engage remote participants.
-Choose the proper software and hardware.
-Casual Wear is fine but please wear appropriate clothing.
-Frame the camera correctly. Have the right light. Look into the camera. Pay attention.
+**Coders will interacting with each other via Video conferencing hence sharing Video Conferencing Etiquette**:
+* Mute yourself when not speaking.
+* Be on time.
+* Ensure your technology (camera, mic etc...) works correctly.
+* Use technology to fully engage remote participants.
+* Choose the proper software and hardware.
+* Casual Wear is fine but please wear appropriate clothing.
+* Frame the camera correctly.
