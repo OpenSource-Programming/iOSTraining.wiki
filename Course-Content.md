@@ -13,4 +13,6 @@ We will introduce two training methods:
 
 Click on below link for Discord access: https://discord.gg/aA68DT3vyg
 
-We recommend to complete both trainings with in 2 Weeks. 
+Course Schedule can be found under below link: (send us a message on Discord if you don't have access to the schedule link below) https://docs.google.com/spreadsheets/d/18d_V8YrbrP28cJkh-EGEGGfJhARSFk57fNVLtImfPWQ/edit?usp=sharing
+
+We recommend to complete both trainings with in 5 Weeks. 
