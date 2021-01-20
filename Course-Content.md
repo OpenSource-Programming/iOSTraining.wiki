@@ -3,7 +3,7 @@ All group members who are part of Swift learning process are required to follow 
 We will introduce two training methods:
 1) Learn Swift Programming in 2 Weeks 
 2) How to make your own App in 1 Week (You will be creating sample App as per Trainers Instructions)
-2) Project - Build Household expense Management iOS App in 2 Weeks
+3) Project - Build Household expense Management iOS App in 2 Weeks
 
 |Learning Method |Learning Method Desc | Youtube Link | Additional Notes | 
 | --- | --- | --- | --- | 
